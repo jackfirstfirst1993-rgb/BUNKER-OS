@@ -1,0 +1,22 @@
+{
+  "language": "en",
+  "password": "123",
+  "performance": "auto",
+  "vault_open_date": "2026-11-27",
+  "branding": {
+    "corp_name": "BUNKER-OS INDUSTRIES",
+    "os_title": "UNIFIED OPERATING SYSTEM v4.02",
+    "network_name": "BUNKNET",
+    "monitor_name": "P.I.P.-UNIT",
+    "radio_name": "BUNK-WAVE",
+    "arcade_name": "BUNKER FUN!"
+  },
+  "safe_exec_dirs": [
+    "C:\\Games",
+    "D:\\Games"
+  ],
+  "extra_music_dirs": [
+    "C:\\Music"
+  ],
+  "overseer_name": "OVERSEER"
+}

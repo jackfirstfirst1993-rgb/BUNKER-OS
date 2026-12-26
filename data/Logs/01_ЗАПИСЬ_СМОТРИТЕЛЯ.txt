@@ -1,0 +1,10 @@
+BUNKER-OS INDUSTRIES // LOG #001 / ЖУРНАЛ СМОТРИТЕЛЯ #001
+
+Terminal initialized in standard mode.
+Drop any .txt files into: data\Logs
+Read Overseer's Field Manual.txt for the full Overseer's Manual.
+
+----------------------------------------------------
+Терминал инициализирован в штатном режиме.
+Поместите любые .txt файлы в папку: data\Logs
+Откройте Справочник Смотрителя Убежища.txt для чтения инструкции по управлению Бункером.

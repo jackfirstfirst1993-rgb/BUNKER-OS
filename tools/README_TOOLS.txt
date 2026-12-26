@@ -1,0 +1,1 @@
+Place portable VLC binaries into tools/vlc/ and links-g.exe into tools/links/ (or download the ready-to-run Windows archive from Releases)

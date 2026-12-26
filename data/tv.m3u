@@ -1,0 +1,10 @@
+#EXTM3U
+# BUNKER-OS CCTV & TV CHANNELS
+#
+# [EN] Add your IPTV streams or IP-camera RTSP links below in the following format:
+# #EXTINF:-1,CAM 04 - GARAGE
+# rtsp://admin:password@192.168.1.50:554/stream1
+#
+# [RU] Добавьте сюда свои IPTV-потоки или RTSP-ссылки IP-камер в формате:
+# #EXTINF:-1,КАМЕРА 4 - ГАРАЖ
+# rtsp://admin:password@192.168.1.50:554/stream1

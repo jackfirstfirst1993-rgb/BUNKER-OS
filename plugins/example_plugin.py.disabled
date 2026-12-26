@@ -1,0 +1,25 @@
+# To enable this plugin, remove .disabled from the filename (leave example_plugin.py)
+# Чтобы активировать плагин, уберите .disabled из имени файла (оставьте example_plugin.py)
+
+
+def register_addon(ctx):
+    """Called on terminal startup. Allows adding a custom menu item.
+    Вызывается при старте терминала. Позволяет добавить свой пункт в главное меню."""
+    is_en = (ctx["t"].lang_code == "en")
+
+    def run_demo():
+        import time
+        import pygame
+
+        screen = ctx["screen"]
+        W, H = ctx["WIDTH"], ctx["HEIGHT"]
+        ctx["snd_enter"].play()
+        screen.fill(ctx["BG_COLOR"])
+        msg = "CUSTOM PLUGIN MODULE LOADED!" if is_en else "ТЕСТОВЫЙ МОДУЛЬ ПОДКЛЮЧЁН УСПЕШНО!"
+        ctx["draw_text"](msg, int(W * 0.08), H // 2, ctx["GREEN"])
+        ctx["draw_scanlines"]()
+        pygame.display.flip()
+        time.sleep(1.5)
+
+    label = "CUSTOM MODULE (PLUGIN)" if is_en else "ПОЛЬЗОВАТЕЛЬСКИЙ МОДУЛЬ (ПЛАГИН)"
+    ctx["register_menu_item"](label, run_demo)
